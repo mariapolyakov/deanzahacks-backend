@@ -1,0 +1,47 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+// Looking for ways to speed up your queries, or scale easily with your serverless or edge functions?
+// Try Prisma Accelerate: https://pris.ly/cli/accelerate-init
+
+generator client {
+  provider = "prisma-client"
+  output   = "../generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+model User {
+  id          Int             @id @default(autoincrement())
+  email       String          @unique
+  name        String?
+  password    String
+  points      UserPoints[]
+  createdAt   DateTime        @default(now())
+  updatedAt   DateTime        @updatedAt
+}
+
+model SkillUpChallenge {
+  id          Int             @id @default(autoincrement())
+  title       String
+  description String?
+  points      Int             @default(0)
+  createdAt   DateTime        @default(now())
+  updatedAt   DateTime        @updatedAt
+  userPoints  UserPoints[]
+}
+
+model UserPoints {
+  id                  Int             @id @default(autoincrement())
+  userId              Int
+  skillUpChallengeId   Int
+  pointsEarned        Int
+  earnedAt            DateTime        @default(now())
+
+  user                User            @relation(fields: [userId], references: [id])
+  skillUpChallenge    SkillUpChallenge @relation(fields: [skillUpChallengeId], references: [id])
+
+  @@unique([userId, skillUpChallengeId])
+}

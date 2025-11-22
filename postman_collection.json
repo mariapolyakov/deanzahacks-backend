@@ -1,0 +1,596 @@
+{
+	"info": {
+		"_postman_id": "backend-api-collection",
+		"name": "Backend API Collection",
+		"description": "Complete collection for testing all backend API endpoints with mock data",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+	},
+	"item": [
+		{
+			"name": "Users",
+			"item": [
+				{
+					"name": "Get All Users",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{baseUrl}}/api/users",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"api",
+								"users"
+							]
+						},
+						"description": "Get all users from the mock data"
+					},
+					"response": []
+				},
+				{
+					"name": "Get All Users with Points",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{baseUrl}}/api/users?includePoints=true",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"api",
+								"users"
+							],
+							"query": [
+								{
+									"key": "includePoints",
+									"value": "true",
+									"description": "Include user points and challenge details"
+								}
+							]
+						},
+						"description": "Get all users with their associated points and challenge details"
+					},
+					"response": []
+				},
+				{
+					"name": "Get User by ID",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{baseUrl}}/api/users/1",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"api",
+								"users",
+								"1"
+							]
+						},
+						"description": "Get a specific user by ID. Valid IDs: 1, 2, 3"
+					},
+					"response": []
+				},
+				{
+					"name": "Get User by ID with Points",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{baseUrl}}/api/users/1?includePoints=true",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"api",
+								"users",
+								"1"
+							],
+							"query": [
+								{
+									"key": "includePoints",
+									"value": "true",
+									"description": "Include user points and challenge details"
+								}
+							]
+						},
+						"description": "Get a specific user by ID with their points and challenge details"
+					},
+					"response": []
+				},
+				{
+					"name": "Get User 2 by ID",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{baseUrl}}/api/users/2",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"api",
+								"users",
+								"2"
+							]
+						},
+						"description": "Get user with ID 2"
+					},
+					"response": []
+				},
+				{
+					"name": "Get User 3 by ID",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{baseUrl}}/api/users/3",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"api",
+								"users",
+								"3"
+							]
+						},
+						"description": "Get user with ID 3"
+					},
+					"response": []
+				},
+				{
+					"name": "Get User Not Found (404)",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{baseUrl}}/api/users/999",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"api",
+								"users",
+								"999"
+							]
+						},
+						"description": "Test error handling for non-existent user (should return 404)"
+					},
+					"response": []
+				},
+				{
+					"name": "Get User Invalid ID (400)",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{baseUrl}}/api/users/invalid",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"api",
+								"users",
+								"invalid"
+							]
+						},
+						"description": "Test error handling for invalid user ID (should return 400)"
+					},
+					"response": []
+				}
+			],
+			"description": "User-related endpoints"
+		},
+		{
+			"name": "Challenges",
+			"item": [
+				{
+					"name": "Get All Challenges",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{baseUrl}}/api/challenges",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"api",
+								"challenges"
+							]
+						},
+						"description": "Get all skill up challenges from the mock data"
+					},
+					"response": []
+				},
+				{
+					"name": "Get All Challenges with User Points",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{baseUrl}}/api/challenges?includeUserPoints=true",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"api",
+								"challenges"
+							],
+							"query": [
+								{
+									"key": "includeUserPoints",
+									"value": "true",
+									"description": "Include user points for each challenge"
+								}
+							]
+						},
+						"description": "Get all challenges with their associated user points"
+					},
+					"response": []
+				},
+				{
+					"name": "Get Challenge by ID",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{baseUrl}}/api/challenges/1",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"api",
+								"challenges",
+								"1"
+							]
+						},
+						"description": "Get a specific challenge by ID. Valid IDs: 1, 2, 3, 4"
+					},
+					"response": []
+				},
+				{
+					"name": "Get Challenge by ID with User Points",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{baseUrl}}/api/challenges/1?includeUserPoints=true",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"api",
+								"challenges",
+								"1"
+							],
+							"query": [
+								{
+									"key": "includeUserPoints",
+									"value": "true",
+									"description": "Include user points for this challenge"
+								}
+							]
+						},
+						"description": "Get a specific challenge with its associated user points"
+					},
+					"response": []
+				},
+				{
+					"name": "Get Challenge 2 by ID",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{baseUrl}}/api/challenges/2",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"api",
+								"challenges",
+								"2"
+							]
+						},
+						"description": "Get challenge with ID 2"
+					},
+					"response": []
+				},
+				{
+					"name": "Get Challenge 3 by ID",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{baseUrl}}/api/challenges/3",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"api",
+								"challenges",
+								"3"
+							]
+						},
+						"description": "Get challenge with ID 3"
+					},
+					"response": []
+				},
+				{
+					"name": "Get Challenge 4 by ID",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{baseUrl}}/api/challenges/4",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"api",
+								"challenges",
+								"4"
+							]
+						},
+						"description": "Get challenge with ID 4"
+					},
+					"response": []
+				},
+				{
+					"name": "Get Challenge Not Found (404)",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{baseUrl}}/api/challenges/999",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"api",
+								"challenges",
+								"999"
+							]
+						},
+						"description": "Test error handling for non-existent challenge (should return 404)"
+					},
+					"response": []
+				},
+				{
+					"name": "Get Challenge Invalid ID (400)",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{baseUrl}}/api/challenges/invalid",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"api",
+								"challenges",
+								"invalid"
+							]
+						},
+						"description": "Test error handling for invalid challenge ID (should return 400)"
+					},
+					"response": []
+				}
+			],
+			"description": "Challenge-related endpoints"
+		},
+		{
+			"name": "Points",
+			"item": [
+				{
+					"name": "Get All User Points",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{baseUrl}}/api/points",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"api",
+								"points"
+							]
+						},
+						"description": "Get all user points records"
+					},
+					"response": []
+				},
+				{
+					"name": "Get Points by User ID",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{baseUrl}}/api/points?userId=1",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"api",
+								"points"
+							],
+							"query": [
+								{
+									"key": "userId",
+									"value": "1",
+									"description": "Filter points by user ID"
+								}
+							]
+						},
+						"description": "Get all points earned by a specific user. Valid user IDs: 1, 2, 3"
+					},
+					"response": []
+				},
+				{
+					"name": "Get Points by User ID 2",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{baseUrl}}/api/points?userId=2",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"api",
+								"points"
+							],
+							"query": [
+								{
+									"key": "userId",
+									"value": "2"
+								}
+							]
+						},
+						"description": "Get all points earned by user ID 2"
+					},
+					"response": []
+				},
+				{
+					"name": "Get Points by User ID 3",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{baseUrl}}/api/points?userId=3",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"api",
+								"points"
+							],
+							"query": [
+								{
+									"key": "userId",
+									"value": "3"
+								}
+							]
+						},
+						"description": "Get all points earned by user ID 3"
+					},
+					"response": []
+				},
+				{
+					"name": "Get Points by Challenge ID",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{baseUrl}}/api/points?challengeId=1",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"api",
+								"points"
+							],
+							"query": [
+								{
+									"key": "challengeId",
+									"value": "1",
+									"description": "Filter points by challenge ID"
+								}
+							]
+						},
+						"description": "Get all points earned for a specific challenge. Valid challenge IDs: 1, 2, 3, 4"
+					},
+					"response": []
+				},
+				{
+					"name": "Get Points by Challenge ID 2",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{baseUrl}}/api/points?challengeId=2",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"api",
+								"points"
+							],
+							"query": [
+								{
+									"key": "challengeId",
+									"value": "2"
+								}
+							]
+						},
+						"description": "Get all points earned for challenge ID 2"
+					},
+					"response": []
+				},
+				{
+					"name": "Get Points by Challenge ID 3",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{baseUrl}}/api/points?challengeId=3",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"api",
+								"points"
+							],
+							"query": [
+								{
+									"key": "challengeId",
+									"value": "3"
+								}
+							]
+						},
+						"description": "Get all points earned for challenge ID 3"
+					},
+					"response": []
+				},
+				{
+					"name": "Get Points by Challenge ID 4",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{baseUrl}}/api/points?challengeId=4",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"api",
+								"points"
+							],
+							"query": [
+								{
+									"key": "challengeId",
+									"value": "4"
+								}
+							]
+						},
+						"description": "Get all points earned for challenge ID 4"
+					},
+					"response": []
+				}
+			],
+			"description": "User points-related endpoints"
+		}
+	],
+	"variable": [
+		{
+			"key": "baseUrl",
+			"value": "http://localhost:3000",
+			"type": "string"
+		}
+	]
+}
+

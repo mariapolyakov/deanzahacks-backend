@@ -1,0 +1,107 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "email": "john.doe@example.com",
+      "name": "John Doe",
+      "password": "hashed_password_123",
+      "createdAt": "2024-01-15T10:00:00.000Z",
+      "updatedAt": "2024-01-20T14:30:00.000Z"
+    },
+    {
+      "id": 2,
+      "email": "jane.smith@example.com",
+      "name": "Jane Smith",
+      "password": "hashed_password_456",
+      "createdAt": "2024-01-16T11:00:00.000Z",
+      "updatedAt": "2024-01-21T15:45:00.000Z"
+    },
+    {
+      "id": 3,
+      "email": "bob.johnson@example.com",
+      "name": "Bob Johnson",
+      "password": "hashed_password_789",
+      "createdAt": "2024-01-17T12:00:00.000Z",
+      "updatedAt": "2024-01-22T16:20:00.000Z"
+    }
+  ],
+  "skillUpChallenges": [
+    {
+      "id": 1,
+      "title": "Complete TypeScript Tutorial",
+      "description": "Finish the complete TypeScript tutorial and pass the assessment",
+      "points": 100,
+      "createdAt": "2024-01-10T09:00:00.000Z",
+      "updatedAt": "2024-01-10T09:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "title": "Build a React Component",
+      "description": "Create a reusable React component with proper TypeScript types",
+      "points": 150,
+      "createdAt": "2024-01-11T10:00:00.000Z",
+      "updatedAt": "2024-01-11T10:00:00.000Z"
+    },
+    {
+      "id": 3,
+      "title": "Master Next.js Routing",
+      "description": "Complete all Next.js routing exercises and build a multi-page app",
+      "points": 200,
+      "createdAt": "2024-01-12T11:00:00.000Z",
+      "updatedAt": "2024-01-12T11:00:00.000Z"
+    },
+    {
+      "id": 4,
+      "title": "Database Design Challenge",
+      "description": "Design and implement a normalized database schema",
+      "points": 250,
+      "createdAt": "2024-01-13T12:00:00.000Z",
+      "updatedAt": "2024-01-13T12:00:00.000Z"
+    }
+  ],
+  "userPoints": [
+    {
+      "id": 1,
+      "userId": 1,
+      "skillUpChallengeId": 1,
+      "pointsEarned": 100,
+      "earnedAt": "2024-01-18T10:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "userId": 1,
+      "skillUpChallengeId": 2,
+      "pointsEarned": 150,
+      "earnedAt": "2024-01-19T11:00:00.000Z"
+    },
+    {
+      "id": 3,
+      "userId": 2,
+      "skillUpChallengeId": 1,
+      "pointsEarned": 100,
+      "earnedAt": "2024-01-20T12:00:00.000Z"
+    },
+    {
+      "id": 4,
+      "userId": 2,
+      "skillUpChallengeId": 3,
+      "pointsEarned": 200,
+      "earnedAt": "2024-01-21T13:00:00.000Z"
+    },
+    {
+      "id": 5,
+      "userId": 3,
+      "skillUpChallengeId": 2,
+      "pointsEarned": 150,
+      "earnedAt": "2024-01-22T14:00:00.000Z"
+    },
+    {
+      "id": 6,
+      "userId": 3,
+      "skillUpChallengeId": 4,
+      "pointsEarned": 250,
+      "earnedAt": "2024-01-23T15:00:00.000Z"
+    }
+  ]
+}
+
